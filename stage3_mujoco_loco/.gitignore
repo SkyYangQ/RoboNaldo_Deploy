@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+# Bundled 30k inference policy
+!packages/model_29999/actor.onnx

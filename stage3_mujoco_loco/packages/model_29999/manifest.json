@@ -1,0 +1,947 @@
+{
+  "schema": "score_multimode_nomode_v1",
+  "checkpoint": "/home/yang/RoboNaldo/artifacts/imported_checkpoints/clean3_usb/model_29999_clean3.pt",
+  "checkpoint_sha256": "8f6d6261f05f1dd22ec73b6cb71c8c429342443f5f5f6102d6a8567f6f63d4ce",
+  "iteration": 29999,
+  "env_sha256": "f58fc551c06c0ec78ce55c3de8ea83cf28364674619872238d12cb4b1fb8eb3c",
+  "motion_sha256": "7bddff4e9339349b1fb7522a293dd89b457a8a55409871e94b01910cbcdfaba2",
+  "actor_sha256": "f77d958ce03588de9dcd6e51748204355c39dd48040ae4c2820c7be3f68e562a",
+  "actor_input": 547,
+  "actor_output": 29,
+  "explicit_mode": false,
+  "control_dt": 0.02,
+  "physics_dt": 0.005,
+  "motion_torso_index": 9,
+  "interface": {
+    "joint_names": [
+      "left_hip_pitch_joint",
+      "right_hip_pitch_joint",
+      "waist_yaw_joint",
+      "left_hip_roll_joint",
+      "right_hip_roll_joint",
+      "waist_roll_joint",
+      "left_hip_yaw_joint",
+      "right_hip_yaw_joint",
+      "waist_pitch_joint",
+      "left_knee_joint",
+      "right_knee_joint",
+      "left_shoulder_pitch_joint",
+      "right_shoulder_pitch_joint",
+      "left_ankle_pitch_joint",
+      "right_ankle_pitch_joint",
+      "left_shoulder_roll_joint",
+      "right_shoulder_roll_joint",
+      "left_ankle_roll_joint",
+      "right_ankle_roll_joint",
+      "left_shoulder_yaw_joint",
+      "right_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "right_elbow_joint",
+      "left_wrist_roll_joint",
+      "right_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "right_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_wrist_yaw_joint"
+    ],
+    "default_joint_pos": [
+      -0.312,
+      -0.312,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.669,
+      0.669,
+      0.2,
+      0.2,
+      -0.363,
+      -0.363,
+      0.2,
+      -0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.6,
+      0.6,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "action_scale": [
+      0.5475464652142303,
+      0.5475464652142303,
+      0.5475464652142303,
+      0.3506614663788243,
+      0.3506614663788243,
+      0.43857731392336724,
+      0.5475464652142303,
+      0.5475464652142303,
+      0.43857731392336724,
+      0.3506614663788243,
+      0.3506614663788243,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.07450087032950714,
+      0.07450087032950714,
+      0.07450087032950714,
+      0.07450087032950714
+    ],
+    "action_clip": [
+      [
+        -6.0,
+        6.0
+      ],
+      [
+        -6.0,
+        6.0
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -6.0,
+        6.0
+      ],
+      [
+        -6.0,
+        6.0
+      ],
+      [
+        -1.2,
+        1.2
+      ],
+      [
+        -6.0,
+        6.0
+      ],
+      [
+        -6.0,
+        6.0
+      ],
+      [
+        -1.2,
+        1.2
+      ],
+      [
+        -6.0,
+        6.0
+      ],
+      [
+        -6.0,
+        6.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -0.6,
+        0.6
+      ],
+      [
+        -0.6,
+        0.6
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -3.0,
+        3.0
+      ]
+    ],
+    "kp": [
+      40.17923847137318,
+      40.17923847137318,
+      40.17923847137318,
+      99.09842777666113,
+      99.09842777666113,
+      28.50124619574858,
+      40.17923847137318,
+      40.17923847137318,
+      28.50124619574858,
+      99.09842777666113,
+      99.09842777666113,
+      14.25062309787429,
+      14.25062309787429,
+      28.50124619574858,
+      28.50124619574858,
+      14.25062309787429,
+      14.25062309787429,
+      28.50124619574858,
+      28.50124619574858,
+      14.25062309787429,
+      14.25062309787429,
+      14.25062309787429,
+      14.25062309787429,
+      14.25062309787429,
+      14.25062309787429,
+      16.77832748089279,
+      16.77832748089279,
+      16.77832748089279,
+      16.77832748089279
+    ],
+    "kd": [
+      2.5578897650279457,
+      2.5578897650279457,
+      2.5578897650279457,
+      6.3088018534966395,
+      6.3088018534966395,
+      1.814445686584846,
+      2.5578897650279457,
+      2.5578897650279457,
+      1.814445686584846,
+      6.3088018534966395,
+      6.3088018534966395,
+      0.907222843292423,
+      0.907222843292423,
+      1.814445686584846,
+      1.814445686584846,
+      0.907222843292423,
+      0.907222843292423,
+      1.814445686584846,
+      1.814445686584846,
+      0.907222843292423,
+      0.907222843292423,
+      0.907222843292423,
+      0.907222843292423,
+      0.907222843292423,
+      0.907222843292423,
+      1.06814150219,
+      1.06814150219,
+      1.06814150219,
+      1.06814150219
+    ],
+    "effort": [
+      88.0,
+      88.0,
+      88,
+      139.0,
+      139.0,
+      50,
+      88.0,
+      88.0,
+      50,
+      139.0,
+      139.0,
+      25.0,
+      25.0,
+      50.0,
+      50.0,
+      25.0,
+      25.0,
+      50.0,
+      50.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ],
+    "armature": [
+      0.01017752,
+      0.01017752,
+      0.01017752,
+      0.025101925,
+      0.025101925,
+      0.00721945,
+      0.01017752,
+      0.01017752,
+      0.00721945,
+      0.025101925,
+      0.025101925,
+      0.003609725,
+      0.003609725,
+      0.00721945,
+      0.00721945,
+      0.003609725,
+      0.003609725,
+      0.00721945,
+      0.00721945,
+      0.003609725,
+      0.003609725,
+      0.003609725,
+      0.003609725,
+      0.003609725,
+      0.003609725,
+      0.00425,
+      0.00425,
+      0.00425,
+      0.00425
+    ],
+    "root_init": {
+      "pos": [
+        0.0,
+        0.0,
+        0.76
+      ],
+      "rot": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lin_vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ang_vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": {
+        ".*_hip_pitch_joint": -0.312,
+        ".*_knee_joint": 0.669,
+        ".*_ankle_pitch_joint": -0.363,
+        ".*_elbow_joint": 0.6,
+        "left_shoulder_roll_joint": 0.2,
+        "left_shoulder_pitch_joint": 0.2,
+        "right_shoulder_roll_joint": -0.2,
+        "right_shoulder_pitch_joint": 0.2
+      },
+      "joint_vel": {
+        ".*": 0.0
+      }
+    }
+  },
+  "command": {
+    "class_type": "whole_body_tracking.tasks.tracking.multi_mode_mdp:MultiModeMotionCommand",
+    "resampling_time_range": [
+      1000000000.0,
+      1000000000.0
+    ],
+    "debug_vis": false,
+    "asset_name": "robot",
+    "motion_file": "/home/ubuntu/Documents/ChatGPT/RoboNaldo/stage3_clean_yichao_kick_20261129/RoboNaldo/motions/right_kick.npz",
+    "anchor_body_name": "torso_link",
+    "body_names": [
+      "pelvis",
+      "left_hip_roll_link",
+      "left_knee_link",
+      "left_ankle_roll_link",
+      "right_hip_roll_link",
+      "right_knee_link",
+      "right_ankle_roll_link",
+      "torso_link",
+      "left_shoulder_roll_link",
+      "left_elbow_link",
+      "left_wrist_yaw_link",
+      "right_shoulder_roll_link",
+      "right_elbow_link",
+      "right_wrist_yaw_link"
+    ],
+    "pose_range": {
+      "x": [
+        -0.05,
+        0.05
+      ],
+      "y": [
+        -0.05,
+        0.05
+      ],
+      "z": [
+        -0.01,
+        0.01
+      ],
+      "roll": [
+        -0.1,
+        0.1
+      ],
+      "pitch": [
+        -0.1,
+        0.1
+      ],
+      "yaw": [
+        -1.0,
+        1.0
+      ]
+    },
+    "velocity_range": {
+      "x": [
+        -0.5,
+        0.5
+      ],
+      "y": [
+        -0.5,
+        0.5
+      ],
+      "z": [
+        -0.2,
+        0.2
+      ],
+      "roll": [
+        -0.52,
+        0.52
+      ],
+      "pitch": [
+        -0.52,
+        0.52
+      ],
+      "yaw": [
+        -0.78,
+        0.78
+      ]
+    },
+    "joint_position_range": [
+      -0.1,
+      0.1
+    ],
+    "joint_position_init_candidates": null,
+    "joint_position_init_candidate_prob": 0.0,
+    "adaptive_kernel_size": 3,
+    "adaptive_lambda": 0.8,
+    "adaptive_uniform_ratio": 0.1,
+    "adaptive_alpha": 0.001,
+    "anchor_visualizer_cfg": {
+      "prim_path": "/Visuals/Command/pose",
+      "markers": {
+        "frame": {
+          "func": "isaaclab.sim.spawners.from_files.from_files:spawn_from_usd",
+          "visible": true,
+          "semantic_tags": null,
+          "copy_from_source": true,
+          "mass_props": null,
+          "deformable_props": null,
+          "rigid_props": null,
+          "collision_props": null,
+          "activate_contact_sensors": false,
+          "scale": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "articulation_props": null,
+          "fixed_tendons_props": null,
+          "spatial_tendons_props": null,
+          "joint_drive_props": null,
+          "visual_material_path": "material",
+          "visual_material": null,
+          "usd_path": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Props/UIElements/frame_prim.usd",
+          "variants": null
+        },
+        "connecting_line": {
+          "func": "isaaclab.sim.spawners.shapes.shapes:spawn_cylinder",
+          "visible": true,
+          "semantic_tags": null,
+          "copy_from_source": true,
+          "mass_props": null,
+          "rigid_props": null,
+          "collision_props": null,
+          "activate_contact_sensors": false,
+          "visual_material_path": "material",
+          "visual_material": {
+            "func": "isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface",
+            "diffuse_color": [
+              1.0,
+              1.0,
+              0.0
+            ],
+            "emissive_color": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "roughness": 1.0,
+            "metallic": 0.0,
+            "opacity": 1.0
+          },
+          "physics_material_path": "material",
+          "physics_material": null,
+          "radius": 0.002,
+          "height": 1.0,
+          "axis": "Z"
+        }
+      }
+    },
+    "soccer_asset_name": "soccer",
+    "ball_position_range_x": [
+      -1.0,
+      1.0
+    ],
+    "ball_position_range_y": [
+      -1.0,
+      1.0
+    ],
+    "ball_position_range_z": [
+      0.0,
+      0.0
+    ],
+    "ball_velocity_range": [
+      -1.0,
+      1.0
+    ],
+    "ball_velocity_y_range": null,
+    "ball_rear_probability": 0.0,
+    "ball_cross_front_probability": 0.0,
+    "ball_cross_front_spawn_x_range": [
+      -1.0,
+      -0.4
+    ],
+    "ball_cross_front_cross_x_range": [
+      0.2,
+      0.5
+    ],
+    "ball_cross_front_lateral_range": [
+      -0.25,
+      0.25
+    ],
+    "ball_cross_front_spawn_lateral_range": null,
+    "ball_cross_front_cross_lateral_range": null,
+    "ball_spawn_rewind_time_range": null,
+    "static_ball_probability": 0.2,
+    "lidar_stale_probability": 0.02,
+    "target_pos_range": {
+      "x": [
+        -5.0,
+        5.0
+      ],
+      "y": [
+        4.0,
+        10.0
+      ],
+      "z": [
+        0.0,
+        2.0
+      ]
+    },
+    "target_sampling_mode": "box",
+    "target_radius_range": [
+      5.0,
+      10.0
+    ],
+    "body_visualizer_cfg": {
+      "prim_path": "/Visuals/Command/pose",
+      "markers": {
+        "frame": {
+          "func": "isaaclab.sim.spawners.from_files.from_files:spawn_from_usd",
+          "visible": true,
+          "semantic_tags": null,
+          "copy_from_source": true,
+          "mass_props": null,
+          "deformable_props": null,
+          "rigid_props": null,
+          "collision_props": null,
+          "activate_contact_sensors": false,
+          "scale": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "articulation_props": null,
+          "fixed_tendons_props": null,
+          "spatial_tendons_props": null,
+          "joint_drive_props": null,
+          "visual_material_path": "material",
+          "visual_material": null,
+          "usd_path": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Props/UIElements/frame_prim.usd",
+          "variants": null
+        },
+        "connecting_line": {
+          "func": "isaaclab.sim.spawners.shapes.shapes:spawn_cylinder",
+          "visible": true,
+          "semantic_tags": null,
+          "copy_from_source": true,
+          "mass_props": null,
+          "rigid_props": null,
+          "collision_props": null,
+          "activate_contact_sensors": false,
+          "visual_material_path": "material",
+          "visual_material": {
+            "func": "isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface",
+            "diffuse_color": [
+              1.0,
+              1.0,
+              0.0
+            ],
+            "emissive_color": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "roughness": 1.0,
+            "metallic": 0.0,
+            "opacity": 1.0
+          },
+          "physics_material_path": "material",
+          "physics_material": null,
+          "radius": 0.002,
+          "height": 1.0,
+          "axis": "Z"
+        }
+      }
+    },
+    "show_ghost_body_frames": true,
+    "shot_visualizer_cfg": {
+      "prim_path": "/Visuals/Command/shot",
+      "markers": {
+        "sphere": {
+          "func": "isaaclab.sim.spawners.shapes.shapes:spawn_sphere",
+          "visible": true,
+          "semantic_tags": null,
+          "copy_from_source": true,
+          "mass_props": null,
+          "rigid_props": null,
+          "collision_props": null,
+          "activate_contact_sensors": false,
+          "visual_material_path": "material",
+          "visual_material": {
+            "func": "isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface",
+            "diffuse_color": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "emissive_color": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "roughness": 0.5,
+            "metallic": 0.0,
+            "opacity": 1.0
+          },
+          "physics_material_path": "material",
+          "physics_material": null,
+          "radius": 0.05,
+          "scale": [
+            0.15,
+            0.15,
+            0.15
+          ],
+          "color": [
+            1.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "goal_visualizer_cfg": {
+      "prim_path": "/Visuals/Command/target",
+      "markers": {
+        "sphere": {
+          "func": "isaaclab.sim.spawners.shapes.shapes:spawn_sphere",
+          "visible": true,
+          "semantic_tags": null,
+          "copy_from_source": true,
+          "mass_props": null,
+          "rigid_props": null,
+          "collision_props": null,
+          "activate_contact_sensors": false,
+          "visual_material_path": "material",
+          "visual_material": {
+            "func": "isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface",
+            "diffuse_color": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "emissive_color": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "roughness": 0.5,
+            "metallic": 0.0,
+            "opacity": 1.0
+          },
+          "physics_material_path": "material",
+          "physics_material": null,
+          "radius": 0.05,
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "color": [
+            0.68,
+            0.85,
+            0.9,
+            0.8
+          ]
+        }
+      }
+    },
+    "estimate_visualizer_cfg": {
+      "prim_path": "/Visuals/Command/estimate/anchor",
+      "markers": {
+        "sphere": {
+          "func": "isaaclab.sim.spawners.shapes.shapes:spawn_sphere",
+          "visible": true,
+          "semantic_tags": null,
+          "copy_from_source": true,
+          "mass_props": null,
+          "rigid_props": null,
+          "collision_props": null,
+          "activate_contact_sensors": false,
+          "visual_material_path": "material",
+          "visual_material": {
+            "func": "isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface",
+            "diffuse_color": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "emissive_color": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "roughness": 0.5,
+            "metallic": 0.0,
+            "opacity": 1.0
+          },
+          "physics_material_path": "material",
+          "physics_material": null,
+          "radius": 0.05,
+          "scale": [
+            0.6,
+            0.6,
+            0.6
+          ],
+          "color": [
+            0.2,
+            0.5,
+            1.0,
+            0.5
+          ]
+        }
+      }
+    },
+    "ball_hit_arrow_cfg": {
+      "prim_path": "/Visuals/Command/estimate/ball_hit_arrow",
+      "markers": {
+        "arrow": {
+          "func": "isaaclab.sim.spawners.from_files.from_files:spawn_from_usd",
+          "visible": true,
+          "semantic_tags": null,
+          "copy_from_source": true,
+          "mass_props": null,
+          "deformable_props": null,
+          "rigid_props": null,
+          "collision_props": null,
+          "activate_contact_sensors": false,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "articulation_props": null,
+          "fixed_tendons_props": null,
+          "spatial_tendons_props": null,
+          "joint_drive_props": null,
+          "visual_material_path": "material",
+          "visual_material": {
+            "func": "isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface",
+            "diffuse_color": [
+              1.0,
+              0.4,
+              0.8
+            ],
+            "emissive_color": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "roughness": 0.5,
+            "metallic": 0.0,
+            "opacity": 1.0
+          },
+          "usd_path": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Props/UIElements/arrow_x.usd",
+          "variants": null
+        }
+      }
+    },
+    "contacted_flag": null,
+    "overline_flag": null,
+    "min_distance_to_goal": null,
+    "target_pos_num_bins": 0.1,
+    "main_foot_name": "right_ankle_roll_link",
+    "critic_frame_index": 240,
+    "stage_name": "task",
+    "start_time_sampling_fraction": 0.0,
+    "warmup_steps": 0,
+    "booster": true,
+    "anchor_xy_offset": [
+      0.15,
+      -0.1
+    ],
+    "control_region_front_halfspace": false,
+    "adapt_command": true,
+    "critical_frame_adaptive_sampling": true,
+    "critical_frame_sampling_window": 10,
+    "use_external_adapt": false,
+    "kick_activation_threshold": 0.0,
+    "kick_hold_steps": 50,
+    "enable_hierarchical_mimic": false,
+    "use_ontime_ball_reset": true,
+    "stand_still_env_ratio": 0.0,
+    "stabilization_upright_target": false,
+    "threshold_r": 0.25,
+    "threshold_t": 0.4,
+    "lambda_factor": 0.5,
+    "target_distance_window_steps": 500,
+    "shot_valid_steps": 500,
+    "shot_success_threshold": 0.35,
+    "goal_reward_burst_steps": 10,
+    "goal_reset_delay_steps": 100,
+    "clamp_ball_spawn_to_wall_box": true,
+    "wall_box_x": [
+      -7.5,
+      7.5
+    ],
+    "wall_box_y": [
+      -4.5,
+      10.5
+    ],
+    "ball_radius": 0.115,
+    "multi_mode_stage": 3,
+    "locomotion_ratio": 0.5,
+    "locomotion_goal_range_x": [
+      -3.0,
+      3.0
+    ],
+    "locomotion_goal_range_y": [
+      -3.0,
+      3.0
+    ],
+    "locomotion_goal_range_z": [
+      -0.1,
+      0.1
+    ],
+    "locomotion_goal_min_distance_xy": 0.5,
+    "locomotion_goal_ball_backoff": 0.15,
+    "locomotion_ball_prediction_horizon": 0.0,
+    "locomotion_ball_prediction_max_displacement": 2.0,
+    "locomotion_goal_shot_heading_blend_distance": 0.0,
+    "planner_tracking_end_frame": 300,
+    "planner_ball_respawn_frame": 400,
+    "planner_cooldown_steps": 50,
+    "planner_min_ball_speed": 0.5,
+    "planner_min_closing_speed": 0.2,
+    "resample_target_on_loco_reset": false,
+    "loco_reset_target_threshold": 1.0,
+    "tracking_debug_color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "locomotion_debug_color": [
+      1.0,
+      0.35,
+      0.0
+    ]
+  },
+  "ball_initial": {
+    "pos": [
+      0.25,
+      1.0,
+      0.12
+    ],
+    "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "lin_vel": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ang_vel": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "source_files": {
+    "multi_mode_mdp.py": "b6412d7820ecb67e2d5716d30579fc4d01a040788471a67ef954e244631292ed",
+    "mdp/commands.py": "7a70222d250ee16e124e82310ef1db2018a0d229ad3af985dc396bf628ea9f22",
+    "mdp/observations.py": "260fbc46858a40bd917a0fbe397eb5e994f3a88f1a2c6f3a322f826f2316cac6"
+  },
+  "export_max_abs_error": 2.86102294921875e-06,
+  "scope": "MuJoCo simulation only. Deterministic actor, clean proprioception, torso ball history10Hz; uniform adaptive-frame sampling without training failure statistics. Not Isaac physics equivalence."
+}
